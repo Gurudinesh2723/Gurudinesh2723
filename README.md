@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Guru Dinesh Reddy</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Prompt+Engineer;Generative+AI+Developer;Full+Stack+Developer&center=true&width=500&height=50">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Developer;Full+Stack+Developer&center=true&width=500&height=50">
 </p>
 
 <h3 align="center">🚀 Building AI-powered solutions & scalable web applications</h3>
