@@ -13,6 +13,7 @@ I'm **Guru Dinesh Reddy**, an AI Developer at String Metaverse in Hyderabad. I b
 | **[Email Scheduler](https://github.com/Gurudinesh2723/reachinbox-scheduler)** | Schedules rate-limited email campaigns with jobs that survive a restart. | BullMQ, Redis, Elasticsearch |
 | **[Fire & Smoke Detection](https://github.com/Gurudinesh2723/Fire-Smoke-Detection-System)** | Finds fire and smoke in images and video, then classifies the fire type. | Python, YOLO |
 | **[Vivaha](https://github.com/Gurudinesh2723/pelli)** · [live](https://vivaha-wedding-seven.vercel.app) | Wedding planning marketplace with vendors, budgets and checklists. | React 19, Express, PostgreSQL |
+| **[Recipe Generator Hub](https://github.com/Gurudinesh2723/Recipe-Generator-Hub)** · [live](https://recipe-generator-hub.vercel.app) | Generates recipes with AI, and lets you save your own and browse by cuisine. | Django, OpenAI API |
 | **[AERION](https://github.com/Gurudinesh2723/aeroplane-test)** · [live](https://aerion-one.vercel.app) | A concept aircraft site where scrolling flies the jet and takes it apart. | Canvas, JavaScript, CSS |
 
 ## Toolkit
